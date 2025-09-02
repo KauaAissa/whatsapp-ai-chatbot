@@ -55,7 +55,7 @@ whatsapp-clinica-bot/
 
 ```mermaid
 flowchart TD
-    A[Usuário no WhatsApp] -->|Mensagem| B[API WhatsApp Cloud (Meta)]
+    A[Usuário no WhatsApp] -->|Mensagem| B[API WhatsApp Cloud - Meta]
     B -->|Webhook| C[Servidor Flask]
     C -->|Pergunta| D[OpenAI GPT-4o-mini]
     D -->|Resposta| C
